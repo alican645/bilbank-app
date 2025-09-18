@@ -63,4 +63,5 @@ Future<T> getValue<T>(LocalStorageKeys key, [T? defaultValue]) async {
     if (value is double) await prefs.setDouble(key.key, value);
     if (value is List<String>) await prefs.setStringList(key.key, value);
   }
+
 }
